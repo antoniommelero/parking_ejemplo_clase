@@ -16,7 +16,7 @@ public class Vehiculo {
 
     public Vehiculo(String matricula, String propietario, String descripcion, boolean abonado) {
         String mensajeValidarMatricula = matriculaValida(matricula);
-        if (!mensajeValidarMatricula.equals("")){
+        if (!mensajeValidarMatricula.isEmpty()){
             throw new IllegalArgumentException(mensajeValidarMatricula);
         }
         this.matricula = matricula;
@@ -43,7 +43,7 @@ public class Vehiculo {
         return descripcion;
     }
 
-    public boolean isAbonado() {
+    public boolean esAbonado() {
         return abonado;
     }
 
